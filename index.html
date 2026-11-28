@@ -26,21 +26,31 @@
         </svg>
         <span>STL <strong>Aquário</strong></span>
       </div>
-      <nav>
-        <button class="filter-btn active" data-filter="all">Todos</button>
-        <button class="filter-btn" data-filter="personagens">Personagens</button>
-        <button class="filter-btn" data-filter="peixes">Peixes & Criaturas</button>
-        <button class="filter-btn" data-filter="grutas">Grutas & Pedras</button>
-        <button class="filter-btn" data-filter="decoracoes">Decorações</button>
-      </nav>
-      <div class="header-count"><span id="count">33</span> modelos</div>
+
+      <div class="section-tabs">
+        <button class="section-tab active" data-section="aquario">🐠 Aquário</button>
+        <button class="section-tab" data-section="fdm">🖨️ Pacote Completo <span class="lock-badge">🔒</span></button>
+      </div>
+
+      <nav id="filter-nav"></nav>
+      <div class="header-count"><span id="count">243</span> modelos</div>
     </div>
   </header>
 
   <main>
-    <div class="hero">
+    <div class="hero" id="hero-aquario">
       <h1>Modelos 3D para Aquário</h1>
       <p>Faça o download dos arquivos STL e imprima decorações incríveis para o seu aquário.</p>
+    </div>
+    <div class="hero" id="hero-fdm" style="display:none">
+      <h1>Pacote Completo FDM</h1>
+      <p>210 modelos utilitários em 17 categorias — impressão FDM, sem suporte na maioria.</p>
+      <div class="fdm-badge-row">
+        <span class="fdm-info-badge">📦 210 modelos</span>
+        <span class="fdm-info-badge">🗂️ 17 categorias</span>
+        <span class="fdm-info-badge">🖨️ Otimizado FDM</span>
+        <span class="fdm-info-badge">🔒 Paywall em breve</span>
+      </div>
     </div>
 
     <div class="grid" id="grid"></div>

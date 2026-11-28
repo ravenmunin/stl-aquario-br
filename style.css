@@ -240,6 +240,55 @@ footer {
   border-top: 1px solid var(--border);
 }
 
+/* ── Section tabs ── */
+.section-tabs {
+  display: flex; gap: 6px; flex-shrink: 0;
+}
+.section-tab {
+  display: flex; align-items: center; gap: 6px;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  padding: 7px 16px;
+  border-radius: 999px;
+  font-size: .85rem; font-weight: 500; font-family: inherit;
+  cursor: pointer;
+  transition: all .2s;
+  white-space: nowrap;
+}
+.section-tab:hover { border-color: var(--accent); color: var(--accent); }
+.section-tab.active {
+  background: rgba(56,189,248,.12);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.lock-badge {
+  font-size: .75em;
+  opacity: .7;
+}
+
+/* ── FDM hero badges ── */
+.fdm-badge-row {
+  display: flex; gap: 10px; flex-wrap: wrap; justify-content: center;
+  margin-top: 16px;
+}
+.fdm-info-badge {
+  background: rgba(56,189,248,.08);
+  border: 1px solid rgba(56,189,248,.2);
+  color: var(--muted);
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: .78rem;
+}
+
+/* ── FDM card support badge ── */
+.badge-support {
+  font-size: .68rem; font-weight: 600; padding: 2px 8px;
+  border-radius: 999px; letter-spacing: .03em;
+}
+.no-sup  { background: rgba(52,211,153,.12); color: var(--green);  border: 1px solid rgba(52,211,153,.3); }
+.yes-sup { background: rgba(251,191,36,.12);  color: var(--yellow); border: 1px solid rgba(251,191,36,.3); }
+
 /* ── Responsive ── */
 @media (max-width: 600px) {
   .header-inner { padding: 10px 16px; }
